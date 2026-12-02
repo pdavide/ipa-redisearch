@@ -1,0 +1,5 @@
+﻿cod_amm	des_amm	Comune	nome_resp	cogn_resp	Cap	Provincia	Regione	sito_istituzionale	Indirizzo	titolo_resp	tipologia_istat	tipologia_amm	acronimo	cf_validato	cf	mail1	tipo_mail1	mail2	tipo_mail2	mail3	tipo_mail3	mail4	tipo_mail4	mail5	tipo_mail5	url_facebook	url_twitter	url_youtube	url_linkedin	liv_accessibili
+c_x001	Comune di Prova "Alta"	Prova				RM	Lazio	www.comune.prova.it			Comuni e loro Consorzi e Associazioni					protocollo@pec.comune.prova.it	Pec	null	null	null	null	null	null	null	null					
+c_x002	Comune di Esempio	Esempio				MI	Lombardia	null			Comuni e loro Consorzi e Associazioni					info@esempio.it	Altro	null	null	esempio@legalmail.it	Pec	null	null	null	null					
+c_bad	solo due campi
+x_scuola	Istituto Comprensivo Test	Torino				TO	Piemonte				Istituti di Istruzione Statale di Ogni Ordine e Grado					null	null	null	null	null	null	null	null	null	null					

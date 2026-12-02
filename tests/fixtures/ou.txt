@@ -1,0 +1,5 @@
+﻿cod_ou	cod_aoo	des_ou	comune	Cap	provincia	Regione	Indirizzo	Tel	nome_resp	cogn_resp	mail_resp	tel_resp	cod_amm	cod_ou_padre	Fax	cod_uni_ou	mail1	tipo_mail1	mail2	tipo_mail2	mail3	tipo_mail3
+Ufficio_Transizione_Digitale									Mario	Rossi	rtd@comune.prova.it		c_x001				rtd@pec.comune.prova.it	Pec	null	null	null	null
+Ufficio_Transizione_Digitale									da_indicare	da_indicare	da_indicare@x.it		c_x002				null	null	null	null	null	null
+Ufficio_Transizione_Digitale									Anna	Bianchi	a@b.it		c_ghost				null	null	null	null	null	null
+Uff_Ragioneria									Luca	Verdi	ragioneria@test.it		x_scuola				null	null	null	null	null	null
