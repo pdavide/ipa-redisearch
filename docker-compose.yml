@@ -1,0 +1,22 @@
+# Local development: builds the image from this checkout and runs Redis 8 + ipa-indexer.
+#
+#   docker compose up -d --build
+#   docker compose logs -f ipa-redisearch
+#   docker compose exec ipa-redisearch ipa-indexer status
+#   redis-cli -a local FT.SEARCH IPAIndex '@city:roma' LIMIT 0 5
+#
+# Settings can be overridden in a .env file next to this one (see README > Configuration).
+# No volume: data lives in the container and is rebuilt from IndicePA on every start.
+
+services:
+  ipa-redisearch:
+    build: .
+    image: ipa-redisearch:dev
+    ports:
+      - "127.0.0.1:${IPA_PORT:-6379}:6379"
+    environment:
+      REDIS_PASSWORD: ${REDIS_PASSWORD:-local}
+      IPA_REFRESH_TIME: ${IPA_REFRESH_TIME:-06:00}
+      IPA_RUN_ON_START: ${IPA_RUN_ON_START:-true}
+    restart: unless-stopped
+    stop_grace_period: 30s
